@@ -3340,6 +3340,7 @@ API | Description | Auth | HTTPS | CORS |
 | [WayMatrix](https://docs.waymatrix.io/api) | Driving time and distance matrices, directions and isochrones for North America; ORS-compatible | `apiKey` | Yes | Yes |
 | [Whentofly](https://whentofly.io/free-flight-api) | Cheapest flight fares by month, weekend or trip length, with booking links | No | Yes | Yes |
 | [Windsock](https://windsock.ai/app/docs) | Aircraft valuations, FAA registry lookups, cost of ownership and aviation market data | `apiKey` | Yes | Unknown |
+| [Yond](https://www.yond.com/developers/) | Private jet charter price estimates by aircraft class for any airport pair | No | Yes | Yes |
 
 **[⬆ Back to Index](#index)**
 <br >
